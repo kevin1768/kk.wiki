@@ -1,3 +1,3 @@
-* [HTML] html
-* [CSS] css
-* [JavaScript]j avaScript
+*[HTML] html
+*[CSS] css
+*[JavaScript]j avaScript
